@@ -17,3 +17,6 @@ jobs:
 
       - name: validate javascript file
         uses: test -f script.js
+
+      - name: validate javascript code
+        uses: test --check script.js
