@@ -1,0 +1,20 @@
+
+name: Second workflow
+
+on: push   
+
+jobs:
+  hi-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Welcome
+        run: echo "Hi I am Sangam Shinde"
+  
+  buy-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Bye
+        run: echo "Bye !!!"
+
