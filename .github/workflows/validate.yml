@@ -12,11 +12,11 @@ jobs:
       - name: Get repository code
         uses: actions/checkout@v4
 
-      - name: validate html file
+      - name: Validate HTML file
         run: test -f index.html
 
-      - name: validate javascript file
+      - name: Validate JavaScript file
         run: test -f script.js
 
-      - name: validate javascript code
-        run: test --check script.js
+      - name: Validate JavaScript code
+        run: node --check script.js
