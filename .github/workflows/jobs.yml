@@ -2,8 +2,10 @@
 name: jobs test
 
 on: 
-  push:
-  workflow_dispatch:
+  workflow_run:
+    workflows: [First Workflow]
+    types:
+      - completed
 
 jobs:
 
