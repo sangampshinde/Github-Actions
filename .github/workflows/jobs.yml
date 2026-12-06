@@ -10,6 +10,7 @@ on:
 jobs:
 
   validate-html:
+    if: ${{ github.event.workflow_run.conclusion == 'sucesss' }}
     runs-on: ubuntu-latest
 
     steps:
