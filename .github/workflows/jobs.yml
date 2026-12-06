@@ -1,0 +1,44 @@
+
+name: jobs test
+
+on: 
+  push:
+  workflow_dispatch:
+
+jobs:
+
+  validate-html:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Get repository code
+        uses: actions/checkout@v4
+
+      - name: Validate HTML file
+        run: test -f index.html
+
+
+  validate-js:
+      runs-on: ubuntu-latest
+
+      steps:
+        - name: Get repository code
+          uses: actions/checkout@v4
+
+        - name: Validate JavaScript file
+          run: test -f script.js
+
+
+  validate-code:
+      needs: [validate-html,validate-js]
+      runs-on: ubuntu-latest
+
+      steps:
+        - name: Get repository code
+          uses: actions/checkout@v4
+
+        - name: Validate JavaScript code
+          run: node --check script.js
+
+        - name: Validate HTML code
+          run: npx htmlhint  index.html

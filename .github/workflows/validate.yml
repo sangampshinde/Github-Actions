@@ -2,8 +2,8 @@
 name: Validate files
 
 on:
-  push:
-
+  # push:
+  workflow_dispatch
 jobs:
   validate-files:
     runs-on: ubuntu-latest

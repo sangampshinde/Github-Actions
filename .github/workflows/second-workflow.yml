@@ -2,7 +2,7 @@
 name: Second workflow
 
 on: 
-  push:
+  # push:
   workflow_dispatch:
 
 jobs:
