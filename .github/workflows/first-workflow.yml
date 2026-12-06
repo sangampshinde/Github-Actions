@@ -7,5 +7,9 @@ jobs:
     steps:
       - name: Hello Github Action
         run:  echo "this is my first Github Action"
+
       - name: Bye Github Action
         run:  echo "Bye Github Action"
+        
+      - name: Intational Fail Workflow
+        run:  exit 1
